@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사랑하는 엄마한테 - 4남매의 편지</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&display=swap');
+
+        body {
+            background-color: #fff0f3;
+            font-family: 'Gowun Batang', serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 650px;
+            width: 100%;
+            background: white;
+            padding: 40px 30px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(255, 77, 109, 0.15);
+            border: 2px solid #ffb3c1;
+            box-sizing: border-box;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .flower-icon {
+            font-size: 45px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h1 {
+            font-family: 'Nanum Pen Script', cursive;
+            font-size: 3.5rem;
+            color: #c9184a;
+            margin: 0;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* 2열로 배치 */
+            gap: 20px;
+        }
+
+        .letter-box {
+            background: #fff8f9;
+            padding: 20px;
+            border-radius: 15px;
+            border-left: 5px solid #ff758f;
+            transition: transform 0.3s ease;
+        }
+
+        .letter-box:hover {
+            transform: translateY(-5px);
+            background: #ffe5ec;
+        }
+
+        .name {
+            display: block;
+            font-weight: bold;
+            color: #a4133c;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #ffccd5;
+            padding-bottom: 5px;
+        }
+
+        .message {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #555;
+            margin: 0;
+            word-break: keep-all;
+        }
+
+        .main-footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .closing {
+            font-family: 'Nanum Pen Script', cursive;
+            font-size: 2rem;
+            color: #c9184a;
+        }
+
+        /* 모바일에서는 1열로 보이게 조절 */
+        @media (max-width: 500px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+            h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="flower-icon">🌺</span>
+        <h1>사랑하는 어무니께</h1>
+        <p style="color: #888;">네 자녀가 마음을 모아서 드립니당♡</p>
+    </header>
+    
+    <div class="grid-container">
+        <div class="letter-box">
+            <span class="name">첫째 채가연</span>
+            <p class="message">오늘 어버이날이야. 지금까지 키워줘서 고마워. 앞으로도 잘 키워줘ㅎㅎㅎㅎㅎㅎ 사랑해~😘</p>
+        </div>
+
+        <div class="letter-box">
+            <span class="name">둘째 채승연</span>
+            <p class="message">엄마 어버이날 축하해 항상 사랑하고 고마워😻😻😻😻😻😻😻😻😻</p>
+        </div>
+
+        <div class="letter-box">
+            <span class="name">셋째 채준기</span>
+            <p class="message">엄마 12년 동안 기념일 때 생일 선물 못 챙겨줘서 미안해. 키워줘서 고마워. 사랑해!</p>
+        </div>
+
+        <div class="letter-box">
+            <span class="name">막내 채민기</span>
+            <p class="message">엄마랑 은행공원 놀러가고 싶어 나랑 놀러가자 사랑해!!</p>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="closing">항상 고마워 그리고 사랑해♥♥♥♥</div>
+        <p style="font-size: 0.8rem; color: #bbb; margin-top: 15px;">2026년 5월 8일 드림</p>
+    </footer>
+</div>
+
+</body>
+</html>
